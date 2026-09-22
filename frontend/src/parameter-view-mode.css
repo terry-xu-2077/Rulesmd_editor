@@ -20,8 +20,3 @@
   font: 12px/1.45 "Cascadia Code", Consolas, monospace;
   color: inherit;
 }
-
-.rawTextTablePane .parameterTableRow.focused .rawParameterValue,
-.rawTextTablePane .parameterTableRow.selected .rawParameterValue {
-  font-weight: 600;
-}
